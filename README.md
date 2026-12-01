@@ -127,6 +127,8 @@ Only share the link with your team, and stop the tunnel when you are done.
 - Tab-switch detection uses the Page Visibility API, so it does not catch every case of working in another window that stays visible next to the browser.
 - Designed for Chrome and Edge.
 
-## Project Author
+## Project Authors
 
 **Manas Mehakare**
+**Aditya Dudhanale**
+**Mohammad Ouanis**
